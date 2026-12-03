@@ -11,38 +11,40 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1.	Open Fusion 360, create a new file and click on Create Sketch.
+ <img width="208" height="418" alt="image" src="https://github.com/user-attachments/assets/1d9265cd-ed76-4e6e-b18f-b13b94ebf040" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+2.	Select the Top Plane to draw the bottom base of the model.
+ <img width="201" height="322" alt="image" src="https://github.com/user-attachments/assets/dddf398f-6cb6-419c-9b4e-7dc5fdf36f5a" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3. Use the Line and Arc tools to draw the base shape with rounded ends. Keep the rounded end radius as 15 mm.
+4. Draw two circles of 12 mm diameter on both ends of the base. Keep the distance between the two hole centres as 70 mm.
+5. Click on Finish Sketch and select Extrude. Give the base a thickness of 10 mm.
+  <img width="196" height="169" alt="image" src="https://github.com/user-attachments/assets/dd849ad1-b6f2-44ed-bce6-b1c01677eb52" />
+<img width="154" height="171" alt="image" src="https://github.com/user-attachments/assets/c22fd224-779a-429c-ab1b-fcd9dcda5d9e" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+6. Select the top face of the base and click on Create Sketch. Draw a circle of 50 mm diameter at the centre.
+7. Click on Finish Sketch and use Extrude to raise the centre circular part to a height of 28 mm.
+8. Select the top face of the raised part and draw two circles of 20 mm and 30 mm diameter at the same centre.
+9. Use Extrude Cut to make the centre hole of 20 mm diameter and give the counterbore a depth of 6 mm with 30 mm diameter.
+10. Select the side face of the raised part and draw a small circle of 6 mm diameter. Keep its centre at 12 mm below the top and use Extrude Cut to make the side hole.
+11. Finally, click on Finish Sketch.
+ <img width="263" height="227" alt="image" src="https://github.com/user-attachments/assets/aea07a7c-5aa0-42c8-a604-9b761f201f9a" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+ 12.Move to new and click drawing and make drawing sketches
+  <img width="295" height="186" alt="image" src="https://github.com/user-attachments/assets/d6c03197-e273-45fa-8e6f-0e62c39ed88e" />
+<img width="286" height="184" alt="image" src="https://github.com/user-attachments/assets/e2bee244-1c09-4ef7-89ec-44516e0e3ec5" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
-
-8.Use revolve option to convert 2D to 3D.
-
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+<img width="940" height="700" alt="image" src="https://github.com/user-attachments/assets/cda745d5-ab2e-410e-970a-b65fbf31e199" />
+
 
 ## OUTPUT:
+<img width="928" height="659" alt="image" src="https://github.com/user-attachments/assets/0e4680f4-daae-4cfb-a96f-596fc90bce2e" />
 
 ## RESULT:
+
 
 Thus, the cut section for solid model is created.
 
