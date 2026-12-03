@@ -31,14 +31,15 @@ To create the solid model from given drawing and section the solid model
 11. Finally, click on Finish Sketch.
  <img width="263" height="227" alt="image" src="https://github.com/user-attachments/assets/aea07a7c-5aa0-42c8-a604-9b761f201f9a" />
 
+ 
  12.Move to new and click drawing and make drawing sketches
+ 
  <img width="295" height="186" alt="image" src="https://github.com/user-attachments/assets/d6c03197-e273-45fa-8e6f-0e62c39ed88e" />
-<img width="286" height="184" alt="image" src="https://github.com/user-attachments/assets/e2bee244-1c09-4ef7-89ec-44516e0e3ec5" />
 
+<img width="286" height="184" alt="image" src="https://github.com/user-attachments/assets/e2bee244-1c09-4ef7-89ec-44516e0e3ec5" />
 
 ## INPUT:
 <img width="940" height="700" alt="image" src="https://github.com/user-attachments/assets/cda745d5-ab2e-410e-970a-b65fbf31e199" />
-
 
 ## OUTPUT:
 <img width="928" height="659" alt="image" src="https://github.com/user-attachments/assets/0e4680f4-daae-4cfb-a96f-596fc90bce2e" />
